@@ -4,7 +4,7 @@ A collection of hands-on Linux labs, from basic commands to Bash scripting. Each
 
 ![Linux](https://img.shields.io/badge/Linux-labs-FCC624?logo=linux&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-scripting-4EAA25?logo=gnubash&logoColor=white)
-![Labs](https://img.shields.io/badge/labs-3-blue)
+![Labs](https://img.shields.io/badge/labs-4-blue)
 
 ## Table of Contents
 
@@ -13,6 +13,7 @@ A collection of hands-on Linux labs, from basic commands to Bash scripting. Each
 | 01 | [Introduction to Linux Basic Commands](labs/01-linux-basic-commands/) | Beginner | `ls`, `cd`, `pwd`, `mkdir`, `rmdir`, `rm`, `touch`, `cp`, `mv`, Bash scripting |
 | 02 | [Understanding Linux File Systems](labs/02-linux-file-systems/) | Beginner | ext4, XFS, Btrfs, `lsblk`, `df`, `mount`, file system monitoring script |
 | 03 | [Working with File Management Tools](labs/03-file-management-tools/) | Beginner | `cp`, `mv`, `rm`, `find`, `tar`, backup script |
+| 04 | [Working with Text Files](labs/04-working-with-text-files/) | Beginner | `cat`, `grep`, `awk`, `sed`, log parsing script |
 
 More labs will be added here as they are completed.
 
@@ -30,9 +31,12 @@ Linux-Deep-dive/
     ├── 02-linux-file-systems/
     │   ├── README.md
     │   └── fs_monitor.sh
-    └── 03-file-management-tools/
+    ├── 03-file-management-tools/
+    │   ├── README.md
+    │   └── backup_script.sh
+    └── 04-working-with-text-files/
         ├── README.md
-        └── backup_script.sh
+        └── log_parser.sh
 ```
 
 Every lab lives in its own numbered folder (`NN-short-name`) with a `README.md` describing the lab, plus any scripts or files it uses.
