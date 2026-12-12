@@ -1,0 +1,51 @@
+# Linux Deep Dive
+
+A collection of hands-on Linux labs, from basic commands to Bash scripting. Each lab has clear objectives, step-by-step tasks with expected outcomes, and a summary, so it can be followed on any Linux distribution (Ubuntu, Fedora, Debian and others).
+
+![Linux](https://img.shields.io/badge/Linux-labs-FCC624?logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-scripting-4EAA25?logo=gnubash&logoColor=white)
+![Labs](https://img.shields.io/badge/labs-1-blue)
+
+## Table of Contents
+
+| # | Lab | Level | Topics |
+| --- | --- | --- | --- |
+| 01 | [Introduction to Linux Basic Commands](labs/01-linux-basic-commands/) | Beginner | `ls`, `cd`, `pwd`, `mkdir`, `rmdir`, `rm`, `touch`, `cp`, `mv`, Bash scripting |
+
+More labs will be added here as they are completed.
+
+## Repository Structure
+
+```text
+Linux-Deep-dive/
+├── README.md
+├── LAB_TEMPLATE.md
+├── .gitignore
+└── labs/
+    └── 01-linux-basic-commands/
+        ├── README.md
+        └── create_files.sh
+```
+
+Every lab lives in its own numbered folder (`NN-short-name`) with a `README.md` describing the lab, plus any scripts or files it uses.
+
+## How to Use This Repository
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/HafizSufiyan786/Linux-Deep-dive.git
+   cd Linux-Deep-dive
+   ```
+
+2. Open a lab folder and follow its `README.md`.
+3. Do the exercises in a scratch directory (for example `~/lab-practice`), not inside the cloned repository, so that commands like `rm -r` cannot affect your files here.
+
+## Requirements
+
+- A Linux-based operating system (Ubuntu, Fedora, Debian or similar).
+- A terminal and a text editor such as `nano`.
+
+## Adding a New Lab
+
+Copy [`LAB_TEMPLATE.md`](LAB_TEMPLATE.md) into a new folder under `labs/` named `NN-short-name`, rename it to `README.md`, fill it in, and add a row to the table above.

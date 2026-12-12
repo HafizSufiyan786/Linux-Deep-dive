@@ -1,0 +1,7 @@
+# Output created by lab exercises
+lab_files/
+
+# Editor and OS files
+*.swp
+*~
+.DS_Store
